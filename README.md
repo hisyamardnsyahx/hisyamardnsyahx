@@ -29,11 +29,6 @@
 
 Software Engineering Technology (D4 TRPL) undergraduate at **Universitas Gadjah Mada** based in Yogyakarta, Indonesia. I build full-stack web applications, real-time multimodal & voice AI assistants, and computer vision systems focused on accessibility and civic impact.
 
-- 🔭 **Currently building:** Voice-first AI workflows (**Andora**), multimodal accessibility tooling (**Netrai**), and citation-first open-data RAG systems (**IDMC Chatbot**).
-- 🧭 **Leadership & Engineering:** Deputy Head of Software Research & Development at **KOMATIK UGM** · Frontend Developer at **BEM KM UGM** · Former Teaching Assistant (Computer Technology & Installation).
-- 🛰️ **Previous Internships:** **Gadjah Mada Aerospace Team** — built a real-time Web Ground Control Station (*Ugrasena*) and a real-time YOLO/OpenCV object detection pipeline (*Narantaka*).
-- 🏆 **Recognition:** Finalist at **GEMASTIK XVIII (2025)** Software Development Division · Google Solution Challenge & GDGoC UGM Front-End Hacker.
-
 ---
 
 ## Featured Projects
